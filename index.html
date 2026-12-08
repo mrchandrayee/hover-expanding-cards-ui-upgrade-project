@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hover Expanding Cards UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+<header class="hero"><h1>HOVER EXPANDING CARDS<br>UI UPGRADE</h1><p>HTML | CSS</p></header>
+
+<section class="demo">
+<h2>BASIC HOVER EXPANDING CARDS UI</h2>
+<div class="cards basic-cards" aria-label="Basic planet cards">
+  <button class="planet-card" data-planet="Mercury" style="--planet-image:url('../assets/mercury.jpg')"><span>Mercury</span></button>
+  <button class="planet-card" data-planet="Venus" style="--planet-image:url('../assets/venus.jpg')"><span>Venus</span></button>
+  <button class="planet-card" data-planet="Earth" style="--planet-image:url('../assets/earth.jpg')"><span>Earth</span></button>
+  <button class="planet-card" data-planet="Mars" style="--planet-image:url('../assets/mars.jpg')"><span>Mars</span></button>
+  <button class="planet-card" data-planet="Jupiter" style="--planet-image:url('../assets/jupiter.jpg')"><span>Jupiter</span></button>
+  <button class="planet-card" data-planet="Saturn" style="--planet-image:url('../assets/saturn.jpg')"><span>Saturn</span></button>
+  <button class="planet-card" data-planet="Uranus" style="--planet-image:url('../assets/uranus.jpg')"><span>Uranus</span></button>
+  <button class="planet-card" data-planet="Neptune" style="--planet-image:url('../assets/neptune.jpg')"><span>Neptune</span></button>
+</div>
+</section>
+
+<section class="demo premium-demo">
+<h2>PREMIUM HOVER EXPANDING CARDS UI</h2>
+<div class="cards premium-cards" id="premiumCards" aria-label="Premium interactive planet cards">
+  <button class="planet-card" data-planet="Mercury"><img src="assets/mercury.jpg" alt="Mercury planet"><span>Mercury</span></button>
+  <button class="planet-card" data-planet="Venus"><img src="assets/venus.jpg" alt="Venus planet"><span>Venus</span></button>
+  <button class="planet-card" data-planet="Earth"><img src="assets/earth.jpg" alt="Earth planet"><span>Earth</span></button>
+  <button class="planet-card" data-planet="Mars"><img src="assets/mars.jpg" alt="Mars planet"><span>Mars</span></button>
+  <button class="planet-card" data-planet="Jupiter"><img src="assets/jupiter.jpg" alt="Jupiter planet"><span>Jupiter</span></button>
+  <button class="planet-card" data-planet="Saturn"><img src="assets/saturn.jpg" alt="Saturn planet"><span>Saturn</span></button>
+  <button class="planet-card" data-planet="Uranus"><img src="assets/uranus.jpg" alt="Uranus planet"><span>Uranus</span></button>
+  <button class="planet-card" data-planet="Neptune"><img src="assets/neptune.jpg" alt="Neptune planet"><span>Neptune</span></button>
+</div>
+<p class="selection" id="selection" aria-live="polite">Hover or select a planet to explore</p>
+</section>
+
+<section class="code-grid" aria-label="Readable source fragments from video">
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>HTML</b></div><pre><code>&lt;div class="cards-container"&gt;
+  &lt;div class="card"&gt;
+    &lt;img src="planet.jpg" alt="Planet"&gt;
+    &lt;div class="card-content"&gt;
+      &lt;h3&gt;Earth&lt;/h3&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="card"&gt;...&lt;/div&gt;
+&lt;/div&gt;</code></pre></div>
+<div class="code-window"><div class="window-head"><i></i><i></i><i></i><b>CSS</b></div><pre><code><em>.cards-container</em> {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+  height: 300px;
+}
+
+<em>.card</em> {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  transition: flex .5s ease;
+}
+
+<em>.card:hover</em> {
+  flex: 4;
+}</code></pre></div>
+</section>
+<footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body></html>
